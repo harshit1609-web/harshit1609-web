@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full stack Developer | Web Developer | AI enthusiast
+Student | Full stack Developer | Web Developer | AI Enthusiast | Android Developer | Artist 
 
 
 ## 🌐 Socials:
